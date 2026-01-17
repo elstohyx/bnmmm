@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/assets/logo-DCd_C1BJ.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مركز مساعد الباحث v2 | منصة الوعي البحثي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Cairo', 'sans-serif'],
+              serif: ['Amiri', 'serif'],
+              academic: ['Noto Naskh Arabic', 'serif'],
+            },
+            colors: {
+              void: '#020617',
+              obsidian: {
+                900: '#0f172a',
+                950: '#020617',
+              },
+              gold: {
+                400: '#fbbf24',
+                500: '#f59e0b',
+                600: '#d97706',
+                700: '#b45309',
+              },
+              royal: {
+                300: '#93c5fd',
+                400: '#60a5fa',
+                500: '#3b82f6',
+                600: '#2563eb',
+              },
+              silver: {
+                100: '#f1f5f9',
+                200: '#e2e8f0',
+                300: '#cbd5e1',
+                400: '#94a3b8',
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body { background-color: #020617; color: #cbd5e1; font-family: 'Cairo', sans-serif; }
+      .text-glow { text-shadow: 0 0 20px rgba(245, 158, 11, 0.3); }
+      .custom-scrollbar::-webkit-scrollbar { width: 5px; }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
+      .animate-fade-in { animation: fadeIn 0.5s ease-out; }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      .academic-rich-text p { margin-bottom: 1.5rem; text-align: justify; line-height: 2.2; }
+    </style>
+
+  <link rel="stylesheet" href="/index.css">
+    <script type="importmap">
+    {
+      "imports": {
+        "react-markdown": "https://esm.sh/react-markdown@^10.1.0",
+        "recharts": "https://esm.sh/recharts@^3.6.0",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "idb": "https://esm.sh/idb@^8.0.3",
+        "pdfjs-dist": "https://esm.sh/pdfjs-dist@^5.4.530",
+        "docx": "https://esm.sh/docx@^9.5.1",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+        "mermaid": "https://esm.sh/mermaid@^11.12.2"
+      }
+    }
+    </script>
+  <script type="module" crossorigin src="/assets/index-uDPgRS0H.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
